@@ -8,6 +8,8 @@ permissions:
   attestations: write
 jobs:
   donate:
-    uses: Ikaleio/dubias/.github/workflows/donate.yml@2531f325ef0f84c3526d0306c0b6ec0b8f19897a
+    uses: Ikaleio/dubias/.github/workflows/donate.yml@cde52bddb944027bb5faaddba0525b2c5b40367c
+    with:
+      task: openrouter
     secrets:
       provider_key: ${{ secrets.DONATION_OR_6E90C7 }}
